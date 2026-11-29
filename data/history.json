@@ -119,16 +119,6 @@
     "source_name": "GNews site: Kyst.no",
     "title": "(+) Laks på over fem kilo rømte fra lokalitet - Kyst.no"
   },
-  "(+) lerøy får leggja sjøkabel til djupestallen - tysnesbladet": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZWFoS29sV1loWVg0clYwb0lROTI0NGFVb2o0YlRmX29tdWVkSFhJTFRMblJzbEJEZjhPcTBpazN1OGYxNTlYVEtSU1hDVXQ0eVJVenFQekZQV1JNNVBMREwxT19vRFpUcXFYcXFtNWpnUUNEdWtXTmJLMHpnUnV4UVAxWjFSalhMYmRvOHN3?oc=5",
-    "published": "Fri, 30 Oct 2026 10:00:00 GMT",
-    "source_name": "GNews: sjøkabel/sjøledning",
-    "title": "(+) Lerøy får leggja sjøkabel til Djupestallen - tysnesbladet"
-  },
   "(+) planlegger biokarbon­fabrikk til 40.000 tonn på herøya - bygg.no": {
     "categories": [
       "industri"
@@ -511,6 +501,16 @@
     "source_name": "iLaks",
     "title": "De største tjener mest: Smoltgigantene drar fra feltet"
   },
+  "den var verdens lengste bru i halvannet år – så forsvant den i fjorden": {
+    "categories": [
+      "infrastruktur"
+    ],
+    "first_seen": "2026-11-29T14:26:26.415075+00:00",
+    "link": "https://www.tu.no/samferdsel/det-fryktelig-hoye-fagverket-1/7178802",
+    "published": "Sun, 29 Nov 2026 05:00:00 +0100",
+    "source_name": "Teknisk Ukeblad (TU.no)",
+    "title": "Den var verdens lengste bru i halvannet år – så forsvant den i fjorden"
+  },
   "drømmen om offshore-oppdrett hemmes av uavklart skatteregning": {
     "categories": [
       "oppdrett"
@@ -551,16 +551,6 @@
     "source_name": "GNews: kantring/vrak/berging",
     "title": "Dødstallet stiger etter at migrantbåt kantret utenfor Senegal - VG"
   },
-  "enova gir 3,9 milliarder til to flytende havvindanlegg": {
-    "categories": [
-      "industri"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://www.tu.no/energi/endelig-havvind-svar-enova-gir-39-milliarder-til-to-flytende-havvindanlegg/7179951",
-    "published": "Fri, 30 Oct 2026 08:53:49 +0100",
-    "source_name": "Teknisk Ukeblad (TU.no)",
-    "title": "Enova gir 3,9 milliarder til to flytende havvindanlegg"
-  },
   "finansdepartementet om offshore oppdrett-kritikk: – skiller seg fra kystnært havbruk på flere områder": {
     "categories": [
       "oppdrett"
@@ -600,16 +590,6 @@
     "published": "Sun, 01 Nov 2026 05:54:52 GMT",
     "source_name": "GNews: grunnstøting/forlis",
     "title": "Funnet død 600 kilometer unna forlis - TV 2 Play"
-  },
-  "får milliardbeløp for å gjøre havvind billigere": {
-    "categories": [
-      "industri"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://www.nrk.no/rogaland/enova-bevilger-4-milliarder-til-prosjekt-som-skal-gjore-havvind-billigere-1.18069163",
-    "published": "Fri, 30 Oct 2026 10:16:12 GMT",
-    "source_name": "NRK Rogaland",
-    "title": "Får milliardbeløp for å gjøre havvind billigere"
   },
   "grønt lys til å bygge datasenter og batterifabrikk i orkanger": {
     "categories": [
@@ -985,16 +965,6 @@
     "source_name": "GNews: ny kai/molo/bru",
     "title": "Næringsliv, Fiskeri | Nå vil Petter bygge ny kai i havna - Lofot-Tidende"
   },
-  "pareto: – flere tilbakeslag enn jubelscener for landbasert oppdrett": {
-    "categories": [
-      "oppdrett"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://ilaks.no/pareto-flere-tilbakeslag-enn-jubelscener-for-landbasert-oppdrett/?mtm_campaign=feed_click&mtm_kwd=pareto-flere-tilbakeslag-enn-jubelscener-for-landbasert-oppdrett&mtm_source=RSS2&mtm_medium=feed",
-    "published": "Thu, 29 Oct 2026 16:22:56 +0000",
-    "source_name": "iLaks",
-    "title": "Pareto: – Flere tilbakeslag enn jubelscener for landbasert oppdrett"
-  },
   "pedersen stoler hundre prosent på kaiformannen (+) - fiskeribladet": {
     "categories": [
       "infrastruktur"
@@ -1125,16 +1095,6 @@
     "source_name": "NRK Nordland",
     "title": "Sola skinner, men flåten må stå: – Kan ikke bare diktere at vi skal vike"
   },
-  "statnett: norsk havvind vil trolig aldri lønne seg uten støtte": {
-    "categories": [
-      "industri"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://www.tu.no/energi/statnett-norsk-havvind-vil-trolig-aldri-lonne-seg-uten-stotte/7179911",
-    "published": "Fri, 30 Oct 2026 07:39:57 +0100",
-    "source_name": "Teknisk Ukeblad (TU.no)",
-    "title": "Statnett: Norsk havvind vil trolig aldri lønne seg uten støtte"
-  },
   "stor redningsaksjon etter at fiskebåt gikk ned utenfor island - fiskeribladet": {
     "categories": [
       "havari_berging"
@@ -1154,16 +1114,6 @@
     "published": "Thu, 19 Nov 2026 04:25:58 GMT",
     "source_name": "GNews site: IntraFish",
     "title": "Støre besøkte settefiskanlegg: – Det gjør inntrykk på meg (+) - Intrafish"
-  },
-  "teknisk ukeblad brøt god presseskikk": {
-    "categories": [
-      "industri"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://www.tu.no/industri/teknisk-ukeblad-brot-god-presseskikk/7179742",
-    "published": "Thu, 29 Oct 2026 15:47:42 +0100",
-    "source_name": "Teknisk Ukeblad (TU.no)",
-    "title": "Teknisk Ukeblad brøt god presseskikk"
   },
   "tester grensene for havbruk til havs - kyst.no": {
     "categories": [
@@ -1204,16 +1154,6 @@
     "published": "Thu, 05 Nov 2026 22:18:10 GMT",
     "source_name": "GNews: grunnstøting/forlis",
     "title": "To til sykehus etter grunnstøting - Helgelands Blad"
-  },
-  "tre funnet døde etter borr-forlis - e24": {
-    "categories": [
-      "havari_berging"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMDF5Q0FfbG1BSlJsMm11dGUxcE1tRFFHWjFfbS1nQkk0dlJrcTlvMHcwNU44blRuNnVpWVFDUTlzQldSVUdBcGhOc0xpb0w5WXBpRzg3VzdKYnlXenB5MEtXNDRrM1ZBVXIwcVNvd3lGYTl6Vk9NZkFCcWFLUVk?oc=5",
-    "published": "Thu, 29 Oct 2026 12:16:36 GMT",
-    "source_name": "GNews: grunnstøting/forlis",
-    "title": "Tre funnet døde etter Borr-forlis - E24"
   },
   "tre omkom etter forliset ved island - kystogfjord.no": {
     "categories": [
@@ -1295,16 +1235,6 @@
     "source_name": "NRK Møre og Romsdal",
     "title": "Vil byggje industripark i urørt natur – øyfolket gir klare beskjeder til kommunen"
   },
-  "vil bytte til seg eiendom for å sikre vei til ny molo - altaposten.no": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa1NMQlJtMnNtaTY3SHRLa3FQR1NkMEtaXzdKVmxFVFM4NkxzcURlNGZaY1FFQ0NWOVA4QTA5bE9sWl93eEhjdHF6WWhBLTNyMGlSUXVNeUxELXJJQkZuZERqYXBwQWJMMnYzdVdyVVluSjJqYWEzOWpfNzRCMlVFR3BrSTRybmo0UkVRS2pDN0pCSnRCOENoQURTbmtRQQ?oc=5",
-    "published": "Thu, 29 Oct 2026 13:00:00 GMT",
-    "source_name": "GNews: ny kai/molo/bru",
-    "title": "Vil bytte til seg eiendom for å sikre vei til ny molo - altaposten.no"
-  },
   "vil varme opp gigantsatsing i møre og romsdal med eget datasenter": {
     "categories": [
       "oppdrett"
@@ -1375,16 +1305,6 @@
     "source_name": "GNews: kantring/vrak/berging",
     "title": "Øyeblikket da en turistbåt kantret etter å ha blitt truffet på Mississippi-elven. - Vietnam.vn"
   },
-  "– arkitekter må ta sin del av ansvaret": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://www.tu.no/podkast/arkitekter-ma-ta-sin-del-av-ansvaret/7179360",
-    "published": "Fri, 30 Oct 2026 11:59:59 +0100",
-    "source_name": "Teknisk Ukeblad (TU.no)",
-    "title": "– Arkitekter må ta sin del av ansvaret"
-  },
   "– dette er en viktig og helt sentral milepæl for realisering av havbruk til havs - fiskeribladet": {
     "categories": [
       "oppdrett"
@@ -1444,16 +1364,6 @@
     "published": "Fri, 20 Nov 2026 15:50:00 +0100",
     "source_name": "Teknisk Ukeblad (TU.no)",
     "title": "– Hvis du er et elektron, er Tydal veldig sentralt"
-  },
-  "– kan ikke investere før vi har krafttilgang": {
-    "categories": [
-      "industri"
-    ],
-    "first_seen": "2026-10-30T11:29:17.310631+00:00",
-    "link": "https://www.tu.no/energi/lyten-legger-frem-morrow-planer-i-arendal/7179655",
-    "published": "Thu, 29 Oct 2026 16:36:40 +0100",
-    "source_name": "Teknisk Ukeblad (TU.no)",
-    "title": "– Kan ikke investere før vi har krafttilgang"
   },
   "– vi har arbeidet under radaren": {
     "categories": [
