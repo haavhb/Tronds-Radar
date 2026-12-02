@@ -79,6 +79,16 @@
     "source_name": "GNews site: Bygg.no",
     "title": "(+) Fire kjempet om bru­prosjektet – starter bygging i desember - Anlegg.no"
   },
+  "(+) foreslår automatisk lusetelling i alle merder - kyst.no": {
+    "categories": [
+      "oppdrett"
+    ],
+    "first_seen": "2026-12-02T00:05:08.954994+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU5DVEtUOVV6by02dW8ydk4yaW9mVDB5bHpvVnRKcnFScF9HY0JLQnhqeC03cDZYVlB1NFJXdXpuOTNSeG85YnhTX3lqRUg0SDhDRGpORzZURzdNbVZ3VkxYWjEyOUREcHdmTXVtcXlwekNnMEVqQlJSOTRrVWFqSDBRbk8zdTU3T1JUZElJa3haZTdCczFLMHBjNl94YmVFYUlablBpWnpyZGpVQ1BIbWV3VmVqdw?oc=5",
+    "published": "Tue, 01 Dec 2026 13:05:19 GMT",
+    "source_name": "GNews site: Kyst.no",
+    "title": "(+) Foreslår automatisk lusetelling i alle merder - Kyst.no"
+  },
   "(+) frodig fabrikk kåret til verdens beste bygning - bygg.no": {
     "categories": [
       "industri"
@@ -571,16 +581,6 @@
     "source_name": "GNews: kantring/vrak/berging",
     "title": "Frykt for utslipp fra kantret tankskip - Finansavisen"
   },
-  "funnet død 600 kilometer unna forlis - tv 2 play": {
-    "categories": [
-      "havari_berging"
-    ],
-    "first_seen": "2026-11-01T11:55:40.807301+00:00",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wYUFUZmJ3bk9OY3JxMmtXMTRVaXBoaUlLcEg3SkRhNWo3OWloUUFjZWpqanp4cVBKUFdJSXdZYWJtX1lxd1FCTGw2OF85NmdVWHdfSzc1cTMwb3ZsRHNaNkhIS0hhMk5lWHVyOXdYcVVWZzZhbEFLV1NyTWs?oc=5",
-    "published": "Sun, 01 Nov 2026 05:54:52 GMT",
-    "source_name": "GNews: grunnstøting/forlis",
-    "title": "Funnet død 600 kilometer unna forlis - TV 2 Play"
-  },
   "grønt lys til å bygge datasenter og batterifabrikk i orkanger": {
     "categories": [
       "industri"
@@ -783,6 +783,16 @@
     "source_name": "GNews: kantring/vrak/berging",
     "title": "Migrantbåt kantret utenfor Senegal, minst 21 omkomne. - Vietnam.vn"
   },
+  "migrantbåt kantret: minst 100 omkom - tv 2": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-02T00:05:08.954994+00:00",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjV0WEduSEQ0N0ZtUUZyWWZaVmREanVQUGxaVVZTUTFlQWVodGgxMFAwYTlLSkhZMzgzUmF6RF9aQlh2SjB0WlQ1THBlUHh6anFnUnhCZVdFcGNKb25DaWIxZjFXQzdjTllIeWJILUFHOVkySnVCX0JCNWg2LUJWLTFmNHd4T1JpbmxoNlNiQXNSSzJPeU0xQkFfQVhBeVdzWUVIWU5n?oc=5",
+    "published": "Tue, 01 Dec 2026 14:49:04 GMT",
+    "source_name": "GNews: kantring/vrak/berging",
+    "title": "Migrantbåt kantret: Minst 100 omkom - TV 2"
+  },
   "milliardkutt kan få konsekvenser for karbonfangst": {
     "categories": [
       "industri"
@@ -792,6 +802,26 @@
     "published": "Wed, 25 Nov 2026 10:07:39 +0100",
     "source_name": "Teknisk Ukeblad (TU.no)",
     "title": "Milliardkutt kan få konsekvenser for karbonfangst"
+  },
+  "minst 100 mennesker fra senegal omkom da migrantbåt kantret utenfor mauritania - aftenposten": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-02T00:05:08.954994+00:00",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDFtVVljX3BiMmVHZkVSUTI3NnpsZk5YV3ctc2kycWh2N2w3LUdaUVVPZWdiUWtIRllCb0twNEZ1X0QtNmxtY0YxWVBYTklXU1dlajN6SUNRWk94OERNb3BaMjZTYUs3cTMxVGZVZHo4ZVVYLURIOFZOWko0UE42X2hob2xNYXJqaDNBUXZ6Z3FTVUpGZUlRQy1fbGx4UUl0aXdfakg3NWtscGl0UXdXZmhZd2tGbVdBQUk5MUwxWQ?oc=5",
+    "published": "Tue, 01 Dec 2026 12:21:56 GMT",
+    "source_name": "GNews: kantring/vrak/berging",
+    "title": "Minst 100 mennesker fra Senegal omkom da migrantbåt kantret utenfor Mauritania - Aftenposten"
+  },
+  "minst 50 mennesker fra senegal omkom da migrantbåt kantret utenfor mauritania, ifølge myndighetene - abc nyheter": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-02T00:05:08.954994+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSG9KeVFucllPTm5kUGxJeFZaNmQxOWJGX2tUd0o0REdRc0hMR09LcklPMzFnM0lzUnlDMHphU3RYVjdhZzM0THhSa3VVZGNCZVVqa1IwZG5meGo5WmlBejNvbU5IcF92TlJadHZhYXNUZ1pGRkd0YU1LckFrOU95Z1BwZC1rZFZvUl9mTDl2aDRnZGh3eDBIUEl4bnBSbzNVRWFHVXB4Ym9UNTFYYjZkcXRncE1NbC1TYzNscGdydlVWUDZVYnFQQjczN21hbXZUWmUwUmVR?oc=5",
+    "published": "Tue, 01 Dec 2026 12:21:20 GMT",
+    "source_name": "GNews: kantring/vrak/berging",
+    "title": "Minst 50 mennesker fra Senegal omkom da migrantbåt kantret utenfor Mauritania, ifølge myndighetene - ABC Nyheter"
   },
   "mulig hackerangrep mot norsk varehus: – skade av betydelig omfang": {
     "categories": [
@@ -904,16 +934,6 @@
     "published": "Thu, 26 Nov 2026 14:59:05 GMT",
     "source_name": "GNews: kantring/vrak/berging",
     "title": "Nyheter, Ibiza | Frykt for utslipp fra kantret tankskip utenfor feriefavoritten - Nettavisen"
-  },
-  "nyheter, næringsliv | bruker 790 000 kroner på sjøkabel for tre kunder i follsjøen - telemarksavisa": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-11-01T11:55:40.807301+00:00",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNenBlbXVtMG5qNkR0clE0bjAyWjF6WWRyOTY0ZV9YRjNoVGYxUWN2aTE1NzFWVWJlSHp3LVNDempvbXctQ1FnYk5tOHFMTkp4bDkxY0U0a0hlaUV6SFFueE12RHgxSThzWVdNbUVqTl80cG8tNXpjNnVFekF3Um9sWHBHbXpKZzlsdElsV3NHWmkwM3BqdENR?oc=5",
-    "published": "Sat, 31 Oct 2026 19:52:11 GMT",
-    "source_name": "GNews: sjøkabel/sjøledning",
-    "title": "Nyheter, Næringsliv | Bruker 790 000 kroner på sjøkabel for tre kunder i Follsjøen - Telemarksavisa"
   },
   "nytt datasenterforslag: vil kopiere kjøpesenter-stopp fra 1999": {
     "categories": [
@@ -1035,6 +1055,16 @@
     "source_name": "GNews site: Kyst.no",
     "title": "Sender havbruk til havs på høring - Kyst.no"
   },
+  "signaliserer interesse for å tegne proximar-aksjer for 75 millioner kroner": {
+    "categories": [
+      "oppdrett"
+    ],
+    "first_seen": "2026-12-02T00:05:08.954994+00:00",
+    "link": "https://ilaks.no/signaliserer-interesse-for-a-tegne-proximar-aksjer-for-75-millioner-kroner/?mtm_campaign=feed_click&mtm_kwd=signaliserer-interesse-for-a-tegne-proximar-aksjer-for-75-millioner-kroner&mtm_source=RSS2&mtm_medium=feed",
+    "published": "Tue, 01 Dec 2026 06:16:45 +0000",
+    "source_name": "iLaks",
+    "title": "Signaliserer interesse for å tegne Proximar-aksjer for 75 millioner kroner"
+  },
   "slakteri får bot av mattilsynet – frykter gris ble kokt levende": {
     "categories": [
       "oppdrett"
@@ -1155,6 +1185,16 @@
     "source_name": "NRK Troms og Finnmark",
     "title": "Tror fortøyninger ble løsnet med vilje: – Kunne fått alvorlige konsekvenser"
   },
+  "utvik senior, forlis bar | hun klarte det: nå blir det gransking - nordlys": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-02T00:05:08.954994+00:00",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oWHRadGRpQjdrS2xHVXFuUWw2V2FoOWJFTkxTQUFINHZwQVZCWEZ5OGlNMFF5VGdPZ0xTSExVX2wzNF9BYlNaUHB1LXlEZjg2MjFzLURqU0dadTM2YU14eDlrT3NGc2hxT2hNRXhQWUU3WUhWMnpEV3Y4RmVuUQ?oc=5",
+    "published": "Tue, 01 Dec 2026 19:23:09 GMT",
+    "source_name": "GNews: grunnstøting/forlis",
+    "title": "Utvik Senior, Forlis Bar | Hun klarte det: Nå blir det gransking - Nordlys"
+  },
   "vedvarende slamtrøbbel og høy dødelighet presser frem strategiendring for gigante salmon": {
     "categories": [
       "oppdrett"
@@ -1225,6 +1265,16 @@
     "source_name": "iLaks",
     "title": "Vil varme opp gigantsatsing i Møre og Romsdal med eget datasenter"
   },
+  "vogts gate 26 - byggeprosjekter": {
+    "categories": [
+      "infrastruktur"
+    ],
+    "first_seen": "2026-12-02T00:05:08.954994+00:00",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5INF81d1huWWJ5aVRSWDZkTVNrTURsMVNRMHZZODdlN1N5WG9aYldXZ3BrU2RXZG10X1hwREFlVWF2QWQ1d2ZqWjNXTVdwdFVhZXdPWVAwME9UTkVCSVZkNURCSUZvYjAzLW4yWTJQaGc?oc=5",
+    "published": "Tue, 01 Dec 2026 08:01:23 GMT",
+    "source_name": "GNews site: Bygg.no",
+    "title": "Vogts gate 26 - Byggeprosjekter"
+  },
   "ytre steinsund bru - byggeprosjekter": {
     "categories": [
       "infrastruktur"
@@ -1284,6 +1334,16 @@
     "published": "Sat, 14 Nov 2026 02:33:36 GMT",
     "source_name": "GNews: kantring/vrak/berging",
     "title": "Øyeblikket da en turistbåt kantret etter å ha blitt truffet på Mississippi-elven. - Vietnam.vn"
+  },
+  "– den styggeste manøveren jeg har sett": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-02T00:05:08.954994+00:00",
+    "link": "https://www.tu.no/forsvar/nestenkollisjon-med-fregatt-dere-ma-skjerpe-dere/7190349",
+    "published": "Tue, 01 Dec 2026 10:48:30 +0100",
+    "source_name": "Teknisk Ukeblad (TU.no)",
+    "title": "– Den styggeste manøveren jeg har sett"
   },
   "– dette er en viktig og helt sentral milepæl for realisering av havbruk til havs - fiskeribladet": {
     "categories": [
