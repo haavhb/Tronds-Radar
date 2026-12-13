@@ -19,16 +19,6 @@
     "source_name": "GNews site: Kyst.no",
     "title": "(+) Ber om avklaringer før havbruk til havs-satsing - Kyst.no"
   },
-  "(+) bmo entreprenør skal bygge bru i holtålen - anlegg.no": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-11-13T13:16:45.170575+00:00",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM1JnQmhrdVdIdWFUN1MxV0NBTW5sdnRKZmRQNm4yTWRTbTl3SU9Pck5TaW1NVXBnZTAzWlEybkkxT25oX3lBeE5CTEJMQXJIZG9NZU13aUZJa01jUGE4dEdwc21hSnBPMWRNY00zRE55cEdobnkzdFVVSnE1M3hHWjY5c0xSRlNJVkU4aHp1d3VEelNWWUtkZTN0WFI?oc=5",
-    "published": "Fri, 13 Nov 2026 08:22:12 GMT",
-    "source_name": "GNews site: Bygg.no",
-    "title": "(+) BMO Entreprenør skal bygge bru i Holtålen - Anlegg.no"
-  },
   "(+) brukte 12.000 kubikkmeter betong i milliardskole - bygg.no": {
     "categories": [
       "infrastruktur"
@@ -188,16 +178,6 @@
     "published": "Thu, 26 Nov 2026 13:01:21 GMT",
     "source_name": "GNews site: Bygg.no",
     "title": "(+) Spunt­rigg veltet på riks­vei­prosjekt – traff bil - Anlegg.no"
-  },
-  "(+) stanser karbon­fangst­prosjekt på sement­fabrikk - bygg.no": {
-    "categories": [
-      "industri"
-    ],
-    "first_seen": "2026-11-13T13:16:45.170575+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcms1NmxHOWRuanN3T2VpWUY2ODN3TmNaU3FfTm1nMk1NMWg4Z0FINUdxS1R0Sk91LVl3dHBTQm9XZ2xZMHlpMndVZDVoWHk4Qkc1eVAtV1JOVThqTnR5TU9JbVBDUWpHSklWOERJVEJqWTAxUF9HTzd2RFowd1dGcXpQdjRVT1oydGE1WkcweFUwWTVIQl9TejBzVG5PaGhGdEVNZWVUdmNzeEk?oc=5",
-    "published": "Fri, 13 Nov 2026 12:31:21 GMT",
-    "source_name": "GNews site: Bygg.no",
-    "title": "(+) Stanser karbon­fangst­prosjekt på sement­fabrikk - Bygg.no"
   },
   "(+) staten dømt for brudd på eøs-reglene om vikarbruk: – krever at forbudet oppheves - bygg.no": {
     "categories": [
@@ -982,16 +962,6 @@
     "source_name": "iLaks",
     "title": "Over hundre tusen laks døde etter utsett: – Ikke normalt at vi har den type dødelighet"
   },
-  "pedersen stoler hundre prosent på kaiformannen (+) - fiskeribladet": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-11-13T13:16:45.170575+00:00",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlQ5a1pOZ1NjWE9GYWxzdzIzZnloYk93ajkyc2poaVdvbmp1RENYUlNSNVRDTTZyNjUzZEN1aE9kS3FxdnkybUQtQUI1eGI5YmlHVjA5OEkyd3NLQ09oZmVKNUlFWjYxeEtHYnZvUWhBaFdYUUd0R09CekpRQVlhWTB1RmotakpxcDFWRVpfcENuenpsel9zNkNtYw?oc=5",
-    "published": "Thu, 12 Nov 2026 15:31:15 GMT",
-    "source_name": "GNews site: Fiskeribladet",
-    "title": "Pedersen stoler hundre prosent på kaiformannen (+) - Fiskeribladet"
-  },
   "prosjekteringsgruppeledere va- og prosessanlegg - stillinger - bygg": {
     "categories": [
       "industri"
@@ -1232,6 +1202,16 @@
     "source_name": "iLaks",
     "title": "Veikart og fiskemesser inngår i budsjettforlik i Trøndelag fylkeskommune"
   },
+  "vemodig juleminne: «polnes» gjekk frå jul i brattvåg til forlis på havet - haramsnytt": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-13T20:08:43.301081+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDM4WkZXenF2QmVtYlFPRklNdDZiVW04c0JjazhCOEMyTFFaN3R6M3A4ZE5hd3FjQ1lON0VsczhnUzlIcUZBQU9zV3dnX2ZwdWpib2s2ZGVwUkJ2dU5xeTFOX0tOOGtWWnYyeDh5N3JiVWZQaDJfVi1fT29FdGUtTzlGWGlVQVloQU9oNjFncnVwT21KVDhnbFJfTk1rRFdGX2c?oc=5",
+    "published": "Sun, 13 Dec 2026 09:49:26 GMT",
+    "source_name": "GNews: grunnstøting/forlis",
+    "title": "Vemodig juleminne: «Polnes» gjekk frå jul i Brattvåg til forlis på havet - Haramsnytt"
+  },
   "verden ser til stians (27) arbeidsplass – vil kopiere norges største klima­satsing": {
     "categories": [
       "industri"
@@ -1261,16 +1241,6 @@
     "published": "Fri, 04 Dec 2026 07:23:23 GMT",
     "source_name": "GNews site: Fiskeribladet",
     "title": "Vil bruke 20 millioner kroner på ny fiskerikai - Fiskeribladet"
-  },
-  "vil byggje industripark i urørt natur – øyfolket gir klare beskjeder til kommunen": {
-    "categories": [
-      "industri"
-    ],
-    "first_seen": "2026-11-13T13:16:45.170575+00:00",
-    "link": "https://www.nrk.no/mr/mange-innspel-om-industripark-i-urort-natur-pa-kverve-pa-ellingsoya-i-alesund-kommune-1.18079220",
-    "published": "Fri, 13 Nov 2026 08:43:58 GMT",
-    "source_name": "NRK Møre og Romsdal",
-    "title": "Vil byggje industripark i urørt natur – øyfolket gir klare beskjeder til kommunen"
   },
   "vil varme opp gigantsatsing i møre og romsdal med eget datasenter": {
     "categories": [
