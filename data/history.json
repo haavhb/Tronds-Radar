@@ -179,16 +179,6 @@
     "source_name": "GNews site: Bygg.no",
     "title": "(+) Skal rehabilitere bygnings­masse på smelteverk - Bygg.no"
   },
-  "(+) spuntarbeider forårsaket strømbrudd i sarpsborg - anlegg.no": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-11-17T14:43:52.252811+00:00",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2ZSYVFrRU1GNVFhcGdlTGp4UlNLYmZLV3RHdUhGZzhNeGdrREZEVHBWV3Q2MFJjT3BCOWNjNVF0bjNGRXhmbXEtTlpELWVmUklQeHZtVC1Qd1hZdGhfZENQenZ3TERGY0dQTDBkQ1pPVmRITXZDRW9qWjFjbU9IdVBwdThzQm9WYV9DeC1jSUZ5VEVIb3EteE9XUWRlUk9vOExjR3AzbGdjQmc0OURNbA?oc=5",
-    "published": "Tue, 17 Nov 2026 10:50:59 GMT",
-    "source_name": "GNews site: Bygg.no",
-    "title": "(+) Spuntarbeider forårsaket strømbrudd i Sarpsborg - Anlegg.no"
-  },
   "(+) spunt­rigg veltet på riks­vei­prosjekt – traff bil - anlegg.no": {
     "categories": [
       "infrastruktur"
@@ -349,6 +339,17 @@
     "published": "Tue, 24 Nov 2026 06:08:45 GMT",
     "source_name": "GNews site: Bygg.no",
     "title": "Bygget bru av aluminium fra nedlagt oljeplattform – nå er prosjektet nominert til internasjonal pris - Anlegg.no"
+  },
+  "båt med motoren i gang utløste redningsaksjon": {
+    "categories": [
+      "havari_berging",
+      "oppdrett"
+    ],
+    "first_seen": "2026-12-18T11:29:39.408317+00:00",
+    "link": "https://www.nrk.no/bat-med-motoren-i-gang-utloste-redningsaksjon-1.18097486",
+    "published": "Thu, 17 Dec 2026 16:55:11 GMT",
+    "source_name": "NRK Sørlandet",
+    "title": "Båt med motoren i gang utløste redningsaksjon"
   },
   "bør norske landbaserte oppdrettere konsentrere seg om postsmolt?": {
     "categories": [
@@ -840,6 +841,26 @@
     "source_name": "GNews: ny kai/molo/bru",
     "title": "Kystverket slår fast: Det er behov for ny kai - andalsnes-avis.no"
   },
+  "likene av ektemann og kone funnet i båt som kantret, fire små barn ble foreldreløse. - vietnam.vn": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-18T11:29:39.408317+00:00",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1Q3LUhGbUtydjRYU2RmN1dRVTZzLU5zbFhFNEJiYWFDczVRcGg5N1lEcl8zdU1VQ3hDRzlfT1hqNEJNUTdjRi1OcUxiYlgtaF83ZEQ2RHdtdWpRTmhhYWhzLU9reEZONktqaG85QnZSeHZXdWZPUllLSkNrRC1ibUx2eEQ4eDM2WE5wZ1ppdGZtUQ?oc=5",
+    "published": "Fri, 18 Dec 2026 06:07:21 GMT",
+    "source_name": "GNews: kantring/vrak/berging",
+    "title": "Likene av ektemann og kone funnet i båt som kantret, fire små barn ble foreldreløse. - Vietnam.vn"
+  },
+  "likene av et ektepar ble funnet etter at båten deres kantret på tra khuc-elven. - vietnam.vn": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-18T11:29:39.408317+00:00",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmU0UHZVZHpnbmZPSG9waTNTQVhjcFNOaE1DX2FXc05nU3FIbjRqYk40Y2pVZkJMa09ubGpNRkcxUHJmcDdrbWVqMnhDZEppektndUVVeG1OWXNMZmM4Sjd4YV9sUGJ5SnFfdWxxOFNOTlJwN0VXRmxHVFhuMHh3Qk90cjloZHhKMzh4bHVB?oc=5",
+    "published": "Fri, 18 Dec 2026 06:07:17 GMT",
+    "source_name": "GNews: kantring/vrak/berging",
+    "title": "Likene av et ektepar ble funnet etter at båten deres kantret på Tra Khuc-elven. - Vietnam.vn"
+  },
   "lokal kvintett går sammen om å bygge nytt smoltanlegg i rødøy": {
     "categories": [
       "oppdrett"
@@ -980,17 +1001,6 @@
     "source_name": "iLaks",
     "title": "NOFI henter 40 millioner kroner i ny egenkapital – og skiller ut oljevernvirksomheten"
   },
-  "nofi skiller ut oljevern og rendyrker satsing på havbruk": {
-    "categories": [
-      "havari_berging",
-      "oppdrett"
-    ],
-    "first_seen": "2026-11-17T14:43:52.252811+00:00",
-    "link": "https://ilaks.no/nofi-skiller-ut-oljevern-og-rendyrker-satsing-pa-havbruk/?mtm_campaign=feed_click&mtm_kwd=nofi-skiller-ut-oljevern-og-rendyrker-satsing-pa-havbruk&mtm_source=RSS2&mtm_medium=feed",
-    "published": "Tue, 17 Nov 2026 06:23:42 +0000",
-    "source_name": "iLaks",
-    "title": "NOFI skiller ut oljevern og rendyrker satsing på havbruk"
-  },
   "ny broof(t2)-klassifisering gir flere valgmuligheter på pir - bygg.no": {
     "categories": [
       "infrastruktur"
@@ -1052,6 +1062,16 @@
     "source_name": "GNews: kantring/vrak/berging",
     "title": "Nyheter, Ibiza | Frykt for utslipp fra kantret tankskip utenfor feriefavoritten - Nettavisen"
   },
+  "ordfører etter hastemøte: – konstruktiv dialog": {
+    "categories": [
+      "industri"
+    ],
+    "first_seen": "2026-12-18T11:29:39.408317+00:00",
+    "link": "https://www.nrk.no/artikkel/ordforer-etter-hastemote-konstruktiv-dialog-1536436",
+    "published": "Fri, 18 Dec 2026 09:27:50 GMT",
+    "source_name": "NRK Sørlandet",
+    "title": "Ordfører etter hastemøte: – Konstruktiv dialog"
+  },
   "over hundre tusen laks døde etter utsett: – ikke normalt at vi har den type dødelighet": {
     "categories": [
       "oppdrett"
@@ -1102,6 +1122,16 @@
     "source_name": "NRK Vestland",
     "title": "Rekordår for Hydro: Aukar produksjonen på Husnes"
   },
+  "røde kors: minst 14 døde i forlis ved lampedusa - aftenposten": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-18T11:29:39.408317+00:00",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFd2THEyZjBlTFJzMDEtOEpFX3NKcGE1bTVkSWVxbW1RM2locHRSdUtheFVEWm1GYUhTQ1FuWURYcjY5S3VYRm1UVGdwYktxTWxfc2RnaFd6SmVZUWgza3h4QnF1c05GSTBscWhVQ2JkX1lSR0FrMGo5aWNWN05RMjZmR1ZSaE5SU091VGF4aDR3cDB1T0E?oc=5",
+    "published": "Fri, 18 Dec 2026 09:37:48 GMT",
+    "source_name": "GNews: grunnstøting/forlis",
+    "title": "Røde Kors: Minst 14 døde i forlis ved Lampedusa - Aftenposten"
+  },
   "salaks sikrer seg to nye elektriske lokalitetsbåter": {
     "categories": [
       "oppdrett"
@@ -1111,26 +1141,6 @@
     "published": "Mon, 07 Dec 2026 07:39:24 +0000",
     "source_name": "iLaks",
     "title": "Salaks sikrer seg to nye elektriske lokalitetsbåter"
-  },
-  "salmar: – hjelper lite å åpne nye områder dersom rammevilkårene gjør det økonomisk uforsvarlig å investere": {
-    "categories": [
-      "oppdrett"
-    ],
-    "first_seen": "2026-11-17T14:43:52.252811+00:00",
-    "link": "https://ilaks.no/salmar-det-hjelper-lite-a-apne-nye-omrader-dersom-rammevilkarene-gjor-det-okonomisk-uforsvarlig-a-investere/?mtm_campaign=feed_click&mtm_kwd=salmar-det-hjelper-lite-a-apne-nye-omrader-dersom-rammevilkarene-gjor-det-okonomisk-uforsvarlig-a-investere&mtm_source=RSS2&mtm_medium=feed",
-    "published": "Tue, 17 Nov 2026 14:09:59 +0000",
-    "source_name": "iLaks",
-    "title": "SalMar: – Hjelper lite å åpne nye områder dersom rammevilkårene gjør det økonomisk uforsvarlig å investere"
-  },
-  "sender havbruk til havs på høring - kyst.no": {
-    "categories": [
-      "oppdrett"
-    ],
-    "first_seen": "2026-11-17T14:43:52.252811+00:00",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSHZsczhKLVJtbjE4blpDeU9FM2QzcTBVTnQ5R25WTzZvTHI0aktaM1M4ei1NMUt3bnhMZEd2TWhlb01qZXUwU3VlSE1aZ3F6M2l5SHlPWWt1MmV6ZDUyWEVKb0x5YlEwcGwwdGU3ZTZXNTNVVW9DenhPcnRkbHJMQkhreHFUQTJlS09Mcnlvd1ltNzN0NDdiWldrMEg3Z2luT1cwRw?oc=5",
-    "published": "Tue, 17 Nov 2026 09:24:46 GMT",
-    "source_name": "GNews site: Kyst.no",
-    "title": "Sender havbruk til havs på høring - Kyst.no"
   },
   "senior bruingeniør, oslo / sandvika - stillinger - bygg": {
     "categories": [
@@ -1402,6 +1412,16 @@
     "source_name": "iLaks",
     "title": "Vil varme opp gigantsatsing i Møre og Romsdal med eget datasenter"
   },
+  "vil varsle før alger treffer merdene - kyst.no": {
+    "categories": [
+      "oppdrett"
+    ],
+    "first_seen": "2026-12-18T11:29:39.408317+00:00",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ2JaN2NiYmk2ZWZfRVhRclFueDhQN3k3eGtTUWtENDJIZlVaTFV1YWpnWFJKNXVUVG41Skt4b3ZpTHZRZVc4bEZFVGZCelFrZ29PY2JsTHRkdl9XeGZCQmhwbWdxRmpIZXhYaC1TY3FpeXBFYUhyTWdrckJuMHJ1TzdqYzE?oc=5",
+    "published": "Fri, 18 Dec 2026 10:26:59 GMT",
+    "source_name": "GNews site: Kyst.no",
+    "title": "Vil varsle før alger treffer merdene - Kyst.no"
+  },
   "vindmøllevinge knakk i nederland": {
     "categories": [
       "industri"
@@ -1421,16 +1441,6 @@
     "published": "Tue, 01 Dec 2026 08:01:23 GMT",
     "source_name": "GNews site: Bygg.no",
     "title": "Vogts gate 26 - Byggeprosjekter"
-  },
-  "ytre steinsund bru - byggeprosjekter": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-11-17T14:43:52.252811+00:00",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pLUlGbUhEQTA0cFBmbmRfbHRzNVFnR1dibnlNSDQ2NGpxbEpzQnlQZkNNcHlwYVRmYmE1cTAyaldzaHl2Y0lEWWpNbmJBLVFHeGwzajRHcnRMMEpoZWlmM3ZTaGIwMnNzQ3FIWHhKb2g3b1kwazZRUTNSYTU?oc=5",
-    "published": "Tue, 17 Nov 2026 08:11:09 GMT",
-    "source_name": "GNews site: Bygg.no",
-    "title": "Ytre Steinsund bru - Byggeprosjekter"
   },
   "«triton» sank ved kai: – først og fremst trist. det er en god båt.": {
     "categories": [
@@ -1481,26 +1491,6 @@
     "published": "Tue, 01 Dec 2026 10:48:30 +0100",
     "source_name": "Teknisk Ukeblad (TU.no)",
     "title": "– Den styggeste manøveren jeg har sett"
-  },
-  "– dette er en viktig og helt sentral milepæl for realisering av havbruk til havs - fiskeribladet": {
-    "categories": [
-      "oppdrett"
-    ],
-    "first_seen": "2026-11-17T14:43:52.252811+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ3JQa3gyV29EX3ZSdVhEX2dISHdJbGk2dU1OeThCalozZmZVU1RGd2N6VFRpSjRHbENlQVBfWV9CUUpxOTl1bFBMVTExb2xFeTlKZ2lpOGdGY3VTcmJOMUJEQ0VlTVdaVGpXS3lnNE5mRkQzTF9LSFdoQW41cVNhM0tUX3R6dDk1NkZJREFWNEtoTENDdl9CNnVDZWhVdmdFYTRhMk10X1JHbFJVZUxtNGtEenozamZ1emdYNEdabVEzdmlTb0FNZg?oc=5",
-    "published": "Tue, 17 Nov 2026 09:14:44 GMT",
-    "source_name": "GNews site: Fiskeribladet",
-    "title": "– Dette er en viktig og helt sentral milepæl for realisering av havbruk til havs - Fiskeribladet"
-  },
-  "– dette er en viktig og helt sentral milepæl for realisering av havbruk til havs - intrafish": {
-    "categories": [
-      "oppdrett"
-    ],
-    "first_seen": "2026-11-17T14:43:52.252811+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd1VpWFByYkhiT0dzRmt1TGx0NlhYMHNhNnAwc3lvaDJiM1ZkT0J0UDdlVkpVZTRpN2VIOTJnSUk2UEpPWTljYnY5NVduRVVPeGs3YlhLUGxRbWZDY2xBcjRSZHZ6YU92TGtJSm5tRmZUZ2thQUF2Rk40eHNnc2ZJZmlqSDk3R08xZjBVU2lIbDdRQTFFRzgtYUdCeDU2VDNuVFNtLVVnY0tDUnJzTGktUEJ3djhEdkpZb0szUlI0QUhka1U?oc=5",
-    "published": "Tue, 17 Nov 2026 08:41:10 GMT",
-    "source_name": "GNews site: IntraFish",
-    "title": "– Dette er en viktig og helt sentral milepæl for realisering av havbruk til havs - Intrafish"
   },
   "– dette kan bli et eventyr uten like": {
     "categories": [
