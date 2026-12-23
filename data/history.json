@@ -69,16 +69,6 @@
     "source_name": "GNews site: Bygg.no",
     "title": "(+) Har levert 48.000 tonn betongelementer til Kongsberg-prosjekt - Bygg.no"
   },
-  "(+) husene rives for å gjøre plass til stad skipstunnel - anlegg.no": {
-    "categories": [
-      "industri"
-    ],
-    "first_seen": "2026-11-22T13:28:58.368566+00:00",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLW5nRzQ1djZWV2IyOF9GSEhwTGN0NEp6WmdXLUhwMmhTcXRDejktZGNlNldwR3lTeUZ3cXVRZW9wUjB2NWszT0wxcVdoOElvQk5NMXRBT1JGUU1YWVlLX290WW8wOVZIai14N0l1X0hLWXQwbzV2UmlJNlY4ZUljQ1kwNnJ0V0QteEVGRVJ0MzhWOE1WZm9YYUJudngyVk1hZWtkRkVSU1RnbV95cVpR?oc=5",
-    "published": "Sat, 21 Nov 2026 06:58:36 GMT",
-    "source_name": "GNews site: Bygg.no",
-    "title": "(+) Husene rives for å gjøre plass til Stad skipstunnel - Anlegg.no"
-  },
   "(+) nok en bru skal bygges i solund: lyser ut totalentreprise - anlegg.no": {
     "categories": [
       "infrastruktur"
@@ -169,6 +159,16 @@
     "source_name": "GNews site: Kyst.no",
     "title": "(+) – Belønningen for å utvikle ny teknologi er at vi mister lokaliteter - Kyst.no"
   },
+  "(+) – det finnes ingen «beste teknologi» for alle lokaliteter - kyst.no": {
+    "categories": [
+      "oppdrett"
+    ],
+    "first_seen": "2026-12-23T12:32:22.752521+00:00",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFFlODZzR0paWHo1dVRTY3BFcF9EY2MyNlhXeUNHbGE4dUN5RmpHTE10Y3NaOTFtOWxzMm5GOWRtV3dlUktfMnB1WWc1aHFVVEN6MjMwTlRHWC1QcW54cHBvTDVsT2ZxYWRCOFRrbmQxVDNSRXRXQk42ajViclotcThUNUNwUl9BSkpRRUhBMkdoaVhW?oc=5",
+    "published": "Wed, 23 Dec 2026 07:00:00 GMT",
+    "source_name": "GNews site: Kyst.no",
+    "title": "(+) – Det finnes ingen «beste teknologi» for alle lokaliteter - Kyst.no"
+  },
   "10 reddet og 15 savnet etter forlis utenfor brasil - abc nyheter": {
     "categories": [
       "havari_berging"
@@ -218,16 +218,6 @@
     "published": "Thu, 26 Nov 2026 15:18:03 GMT",
     "source_name": "NRK Vestland",
     "title": "Avslutter redningsaksjon: Mann i 70-årene antatt omkommet"
-  },
-  "bedre fiskevelferd, tilvekst og mtb-utnyttelse har sendt slaktevolumene til nye høyder": {
-    "categories": [
-      "oppdrett"
-    ],
-    "first_seen": "2026-11-22T13:28:58.368566+00:00",
-    "link": "https://ilaks.no/bedre-fiskevelferd-tilvekst-og-mtb-utnyttelse-har-sendt-slaktevolumene-til-nye-hoyder/?mtm_campaign=feed_click&mtm_kwd=bedre-fiskevelferd-tilvekst-og-mtb-utnyttelse-har-sendt-slaktevolumene-til-nye-hoyder&mtm_source=RSS2&mtm_medium=feed",
-    "published": "Sun, 22 Nov 2026 10:47:18 +0000",
-    "source_name": "iLaks",
-    "title": "Bedre fiskevelferd, tilvekst og MTB-utnyttelse har sendt slaktevolumene til nye høyder"
   },
   "bremnes seashore kjøper to lukka merder - intrafish": {
     "categories": [
@@ -480,6 +470,16 @@
     "published": "Thu, 26 Nov 2026 14:56:40 GMT",
     "source_name": "GNews: kantring/vrak/berging",
     "title": "Frykt for utslipp fra kantret tankskip - Finansavisen"
+  },
+  "full stans på rørosbanen": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-23T12:32:22.752521+00:00",
+    "link": "https://www.nrk.no/artikkel/full-stans-pa-rorosbanen-1536802",
+    "published": "Tue, 22 Dec 2026 16:51:33 GMT",
+    "source_name": "NRK Trøndelag",
+    "title": "Full stans på Rørosbanen"
   },
   "få sjøkabel mellom olden og innvik på bordet igjen - fjordingen.no": {
     "categories": [
@@ -832,15 +832,15 @@
     "source_name": "GNews site: Bygg.no",
     "title": "Maskiningeniør? Vi har store prosessanlegg som venter på deg. - stillinger - bygg"
   },
-  "med falsk hjemmeside og 20 dagers overvåkning bremset hackerne gigantprosjektet": {
+  "mattilsynet om foodwatch-skandalen: – lav risiko": {
     "categories": [
-      "infrastruktur"
+      "oppdrett"
     ],
-    "first_seen": "2026-11-22T13:28:58.368566+00:00",
-    "link": "https://www.tu.no/sikkerhet/med-falsk-hjemmeside-og-20-dagers-overvakning-bremset-hackerne-gigantprosjektet/7185621",
-    "published": "Sun, 22 Nov 2026 05:00:00 +0100",
-    "source_name": "Teknisk Ukeblad (TU.no)",
-    "title": "Med falsk hjemmeside og 20 dagers overvåkning bremset hackerne gigantprosjektet"
+    "first_seen": "2026-12-23T12:32:22.752521+00:00",
+    "link": "https://ilaks.no/mattilsynet-om-foodwatch-skandalen-lav-risiko/?mtm_campaign=feed_click&mtm_kwd=mattilsynet-om-foodwatch-skandalen-lav-risiko&mtm_source=RSS2&mtm_medium=feed",
+    "published": "Wed, 23 Dec 2026 07:59:27 +0000",
+    "source_name": "iLaks",
+    "title": "Mattilsynet om Foodwatch-skandalen: – Lav risiko"
   },
   "mener dette kan hjelpe mot lakseastma: – alle leddene må spille på lag": {
     "categories": [
@@ -931,16 +931,6 @@
     "published": "Wed, 09 Dec 2026 14:35:10 +0000",
     "source_name": "iLaks",
     "title": "NOFI henter 40 millioner kroner i ny egenkapital – og skiller ut oljevernvirksomheten"
-  },
-  "ny kai skal gjøre fiskerihverdagen enklere - kystogfjord.no": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-11-22T13:28:58.368566+00:00",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaC1QUlV2RDNxNEU4REp3SkwxMGdrdU51dDNocXZ2M1kzR3otM1NHVndUUDU1VWNUMjVOQUd3VkI5WmtWc3dnM2dVOFBKQzF1VTVtOXpVM3kxSWd6dXBHVGlQUTdsZk04ZzRxVjB3ZVVhQ3JtaWloU3lwcGNXenpYV2xuUnZLTFc1M3VQZlVLcm13OFgzVFNQS21Cb09OM2c?oc=5",
-    "published": "Sat, 21 Nov 2026 07:00:16 GMT",
-    "source_name": "GNews: ny kai/molo/bru",
-    "title": "Ny kai skal gjøre fiskerihverdagen enklere - kystogfjord.no"
   },
   "nyhet: nautilus storm for dypdrift på mer eksponerte lokaliteter - kyst.no": {
     "categories": [
@@ -1142,6 +1132,16 @@
     "source_name": "Teknisk Ukeblad (TU.no)",
     "title": "Slik er det danske Facebook-alternativet bygget opp"
   },
+  "spår nytt mønster for strømprisene": {
+    "categories": [
+      "industri"
+    ],
+    "first_seen": "2026-12-23T12:32:22.752521+00:00",
+    "link": "https://www.tu.no/energi/spar-nytt-monster-for-stromprisene/7195226",
+    "published": "Wed, 23 Dec 2026 11:20:19 +0100",
+    "source_name": "Teknisk Ukeblad (TU.no)",
+    "title": "Spår nytt mønster for strømprisene"
+  },
   "stor redningsaksjon etter at fiskebåt gikk ned utenfor island - fiskeribladet": {
     "categories": [
       "havari_berging"
@@ -1301,6 +1301,16 @@
     "published": "Fri, 04 Dec 2026 07:23:23 GMT",
     "source_name": "GNews site: Fiskeribladet",
     "title": "Vil bruke 20 millioner kroner på ny fiskerikai - Fiskeribladet"
+  },
+  "vil gi rundt 84 millioner til fiskerihavner - skipsrevyen": {
+    "categories": [
+      "infrastruktur"
+    ],
+    "first_seen": "2026-12-23T12:32:22.752521+00:00",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa1ZncFhoVVh1c2x4T2xqMDdqS2drRVB6RWE1WDhXX1d4Q1RYTFF1UUZKUm9VbEVFY1YyT0V2NE1QbVNyT0N2WlcwTDhNVzF0eGh6UHVoYVdyalQ5Y1RyUExKczBhb1RWZDIyUmxVTkdtbGpCdklsY2JxelNyaDcwdUNmMGhpd0VpV0lIc3VxWGhiNE10eE56LW04d242N0tLdE1FTm5TWEYyMTFmdUhGaU4yZjRCdzBnTG5ubQ?oc=5",
+    "published": "Tue, 22 Dec 2026 12:07:01 GMT",
+    "source_name": "GNews site: Skipsrevyen",
+    "title": "Vil gi rundt 84 millioner til fiskerihavner - Skipsrevyen"
   },
   "vil ha fjordspenn eller sjøkabel - morenytt.no": {
     "categories": [
