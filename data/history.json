@@ -19,16 +19,6 @@
     "source_name": "GNews site: Bygg.no",
     "title": "(+) Brukte 12.000 kubikkmeter betong i milliardskole - Bygg.no"
   },
-  "(+) bygget bru av aluminium fra nedlagt oljeplattform – nå får den internasjonal oppmerksomhet - anlegg.no": {
-    "categories": [
-      "infrastruktur"
-    ],
-    "first_seen": "2026-11-25T15:51:30.451018+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT3pOTzU1VGRnMFVZN3VkQmpSZmlVRlhMUmc0YlVBem1JdUF4OVZiZ0xsZ09ySFRDZzdGek5yMGVPNUppT1JESDFZT1RMLXYzY3RTSVdJODl3REdNWFpSRnhpX1NiSXhHaDB6UUtSVFctd2VsNWx6ajRzODM0Snd4VTFZa0ZZRmZ3YXQySk9rbkJDWDNqS05ob2JMcm00NTdCVGJMM0V6WE1kazlTNHRoT181ZHNnaWlEWWEzWGdPWGE1TnZxNWMtRGxKNTdQZk9VS0dPcC11VHNmd0JCWXc?oc=5",
-    "published": "Tue, 24 Nov 2026 06:08:45 GMT",
-    "source_name": "GNews site: Bygg.no",
-    "title": "(+) Bygget bru av aluminium fra nedlagt oljeplattform – nå får den internasjonal oppmerksomhet - Anlegg.no"
-  },
   "(+) domstolene tar i bruk lister over sertifiserte eksperter og co- meklere - bygg.no": {
     "categories": [
       "infrastruktur"
@@ -239,17 +229,6 @@
     "source_name": "Teknisk Ukeblad (TU.no)",
     "title": "Brua var verdens lengste i halvannet år – så forsvant den i fjorden"
   },
-  "brudekket skulle vært på plass i september – er fortsatt i kina": {
-    "categories": [
-      "infrastruktur",
-      "industri"
-    ],
-    "first_seen": "2026-11-25T15:51:30.451018+00:00",
-    "link": "https://www.tu.no/samferdsel/brudekket-skulle-vaert-pa-plass-i-september-har-enna-ikke-forlatt-kina/7188404",
-    "published": "Wed, 25 Nov 2026 07:55:49 +0100",
-    "source_name": "Teknisk Ukeblad (TU.no)",
-    "title": "Brudekket skulle vært på plass i september – er fortsatt i Kina"
-  },
   "brunvoll dobler produksjonsvolumet med storinvestering": {
     "categories": [
       "industri"
@@ -450,6 +429,16 @@
     "published": "Sat, 19 Dec 2026 05:00:00 +0100",
     "source_name": "Teknisk Ukeblad (TU.no)",
     "title": "Forliset altfor mange vet altfor mye om"
+  },
+  "frakteskipet mistet motorkraft – fare for grunnstøting - fjt.no": {
+    "categories": [
+      "havari_berging"
+    ],
+    "first_seen": "2026-12-26T11:49:17.866106+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQREVrdklUQXlOcGp2bmctNElDWnR0QWZUazJldXRCN3dGZzZTMnNDSnN5V2hwYjBKQkRmSC1DTkVGeWJONnlEeWtPTk4zODctRllHU05ZOTdfZENzNVp0T1c1bHVIWFctWWJVOFZmaFNwOE1lWExUZTQ5ZFB3d1BfSnNVSGdDNXFC?oc=5",
+    "published": "Sat, 26 Dec 2026 10:56:52 GMT",
+    "source_name": "GNews: grunnstøting/forlis",
+    "title": "Frakteskipet mistet motorkraft – fare for grunnstøting - fjt.no"
   },
   "frykt for utslipp fra kantret tankskip - finansavisen": {
     "categories": [
@@ -842,16 +831,6 @@
     "source_name": "GNews: kantring/vrak/berging",
     "title": "Migrantbåt kantret: Minst 100 omkom - TV 2"
   },
-  "milliardkutt kan få konsekvenser for karbonfangst": {
-    "categories": [
-      "industri"
-    ],
-    "first_seen": "2026-11-25T15:51:30.451018+00:00",
-    "link": "https://www.tu.no/energi/enova-milliardkutt-kan-fa-konsekvenser-for-karbonfangst/7188442",
-    "published": "Wed, 25 Nov 2026 10:07:39 +0100",
-    "source_name": "Teknisk Ukeblad (TU.no)",
-    "title": "Milliardkutt kan få konsekvenser for karbonfangst"
-  },
   "minst 100 mennesker fra senegal omkom da migrantbåt kantret utenfor mauritania - aftenposten": {
     "categories": [
       "havari_berging"
@@ -1142,16 +1121,6 @@
     "source_name": "GNews site: Fiskeribladet",
     "title": "Søker om gigant-lokalitet i Karlsøy kommune (+) - Fiskeribladet"
   },
-  "tester grensene for havbruk til havs - kyst.no": {
-    "categories": [
-      "oppdrett"
-    ],
-    "first_seen": "2026-11-25T15:51:30.451018+00:00",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLURkUmpUaU05b0VWMU9DRy1YbncwRFg2dlFvYW9BQlNGOGpJVXRhalYwLTFwUnJBZzJVQnVhSTI1dzlCTUtCVnFsVFRqYXF4SG45c2pua0tIQjVSQ2R4a2YxN3diSC01ZmFzR0NFYWJ3RURCZndVOWNpVnJXNnJTZjJPZkdNTUYxcWZyS0xPeDQ3YXV1RVBqQnp3N2pIR0xEV0FBZC00d2NFNHJZWk52bw?oc=5",
-    "published": "Wed, 25 Nov 2026 08:06:54 GMT",
-    "source_name": "GNews site: Kyst.no",
-    "title": "Tester grensene for havbruk til havs - Kyst.no"
-  },
   "to settefiskprodusenter får 600.000 kroner i gebyr": {
     "categories": [
       "oppdrett"
@@ -1291,16 +1260,6 @@
     "published": "Wed, 16 Dec 2026 17:00:00 GMT",
     "source_name": "GNews: sjøkabel/sjøledning",
     "title": "Vil ha fjordspenn eller sjøkabel - morenytt.no"
-  },
-  "vil varme opp gigantsatsing i møre og romsdal med eget datasenter": {
-    "categories": [
-      "oppdrett"
-    ],
-    "first_seen": "2026-11-25T15:51:30.451018+00:00",
-    "link": "https://ilaks.no/vil-varme-opp-gigantsatsing-i-more-og-romsdal-med-eget-datasenter/?mtm_campaign=feed_click&mtm_kwd=vil-varme-opp-gigantsatsing-i-more-og-romsdal-med-eget-datasenter&mtm_source=RSS2&mtm_medium=feed",
-    "published": "Wed, 25 Nov 2026 14:34:01 +0000",
-    "source_name": "iLaks",
-    "title": "Vil varme opp gigantsatsing i Møre og Romsdal med eget datasenter"
   },
   "vil varsle før alger treffer merdene - kyst.no": {
     "categories": [
